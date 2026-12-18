@@ -22,7 +22,7 @@ For a new or moved game, compare the folder name, the file that holds the defaul
 
 For scores, follow each place the change computes or stores a final score to where it is reported, and check how many times a round can reach `recordScore`.
 
-For controls, list the events `start` listens for in `game.ts`, such as `mousemove`, `click` and `keydown` with the keys it checks, and compare them with the README's how to play section. Do this for a new game, a change to the listeners in `start`, and a change to the README.
+For controls, list the events `start` listens for in `game.ts`, such as `pointermove`, `pointerdown` and `keydown` with the keys it checks, and compare them with the README's how to play section. Do this for a new game, a change to the listeners in `start`, and a change to the README.
 
 For drawing, read each value assigned to `fillStyle`, `strokeStyle`, `shadowColor` and `font`, and each colour or font passed to a canvas or DOM call, back to where it comes from.
 
