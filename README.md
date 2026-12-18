@@ -67,9 +67,10 @@ building it, and come and find us to go further.
 
 ## The carnival
 
-The carnival is a small browser game. It ships with one game, the **water
-cannon**, and a midway you walk around: a sunny fairground with tents, rides and
-a booth for every game. Empty booths say "coming soon" until a game fills them.
+The carnival is a small browser game. It ships with two games, the **water
+cannon** and the **ring toss**, and a midway you walk around: a sunny fairground
+with tents, rides and a booth for every game. Empty booths say "coming soon"
+until a game fills them.
 
 You grow your carnival by adding games through your factory. Each game lives in
 its own folder, and the midway finds it there, so a new game touches no shared
@@ -187,7 +188,8 @@ everything off, ask your agent: **Switch off all my factory automations**. See
 
 ## Share your carnival
 
-Everyone starts from the same water cannon and ends up somewhere different.
+Everyone starts from the same water cannon and ring toss and ends up somewhere
+different.
 Show people where yours went:
 
 - **Post it in [Show your carnival](https://github.com/tesslio/tessl-carnival/discussions/13)** as soon as you finish the core
