@@ -1,0 +1,18 @@
+{
+  "name": "tacoda/tessl-carnival",
+  "mode": "vendored",
+  "dependencies": {},
+  "agents": [],
+  "schedules": {
+    "rule-mining": {
+      "cron": "0 6 * * 1",
+      "description": "Look for mistakes code review keeps catching on pull requests and file an issue proposing a rule.",
+      "action": {
+        "skill": "file:tessl-factory#rule-mining",
+        "environment": "tessl-carnival-env",
+        "agent": "claude-code",
+        "model": "claude-sonnet-5-5"
+      }
+    }
+  }
+}
