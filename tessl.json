@@ -13,6 +13,16 @@
         "agent": "claude-code",
         "model": "claude-sonnet-5-5"
       }
+    },
+    "doc-gardening": {
+      "cron": "0 6 * * 1",
+      "description": "Find docs and agent instructions that no longer match the code, and file one issue per stale doc.",
+      "action": {
+        "skill": "file:tessl-factory#doc-gardening",
+        "environment": "tessl-carnival-env",
+        "agent": "claude-code",
+        "model": "claude-sonnet-5-5"
+      }
     }
   }
 }
