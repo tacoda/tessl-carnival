@@ -75,6 +75,10 @@ describe('water cannon', () => {
   it('scores a fast target higher than a slow one', () => {
     const slow = scoreForHit({ ...target, speed: 60 });
     const fast = scoreForHit({ ...target, speed: -180 });
-    expect(Math.max(fast, slow)).toBeGreaterThanOrEqual(slow);
+    expect(fast).toBeGreaterThan(slow);
+  });
+
+  it('ignores the direction of the rail when scoring', () => {
+    expect(scoreForHit({ ...target, speed: -180 })).toBe(scoreForHit({ ...target, speed: 180 }));
   });
 });
