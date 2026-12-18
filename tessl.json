@@ -23,6 +23,16 @@
         "agent": "claude-code",
         "model": "claude-sonnet-5-5"
       }
+    },
+    "test-health": {
+      "cron": "0 6 * * 1",
+      "description": "Find weak, dead or misleading tests and file a GitHub issue for each test worth repairing.",
+      "action": {
+        "skill": "file:tessl-factory#test-health",
+        "environment": "tessl-carnival-env",
+        "agent": "claude-code",
+        "model": "claude-sonnet-5-5"
+      }
     }
   }
 }
